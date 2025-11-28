@@ -1,0 +1,121 @@
+{
+    "categories": [
+      {
+        "title": "Core Web Fundamentals",
+        "skills": [
+          {
+            "name": "HTML5",
+            "level": 95,
+            "icon": "FaHtml5",
+            "color": "#E34F26"
+          },
+          {
+            "name": "CSS3",
+            "level": 90,
+            "icon": "FaCss3Alt",
+            "color": "#1572B6"
+          },
+          {
+            "name": "JavaScript ES6+",
+            "level": 88,
+            "icon": "FaJs",
+            "color": "#F7DF1E"
+          },
+          {
+            "name": "Responsive Design",
+            "level": 92,
+            "icon": "FaMobileAlt",
+            "color": "#06b6d4"
+          }
+        ]
+      },
+      {
+        "title": "Modern Tools & Frameworks",
+        "skills": [
+          {
+            "name": "React.js",
+            "level": 85,
+            "icon": "FaReact",
+            "color": "#61DAFB",
+            "featured": true
+          },
+          {
+            "name": "Vite",
+            "level": 80,
+            "icon": "SiVite",
+            "color": "#646CFF"
+          },
+          {
+            "name": "TailwindCSS",
+            "level": 90,
+            "icon": "SiTailwindcss",
+            "color": "#06B6D4"
+          },
+          {
+            "name": "Framer Motion",
+            "level": 75,
+            "icon": "SiFramer",
+            "color": "#0055FF"
+          }
+        ]
+      },
+      {
+        "title": "Workflow & Tooling",
+        "skills": [
+          {
+            "name": "Git & GitHub",
+            "level": 85,
+            "icon": "FaGithub",
+            "color": "#ffffff"
+          },
+          {
+            "name": "Chrome DevTools",
+            "level": 82,
+            "icon": "FaChrome",
+            "color": "#4285F4"
+          },
+          {
+            "name": "NPM & Package Management",
+            "level": 78,
+            "icon": "FaNpm",
+            "color": "#CB3837"
+          },
+          {
+            "name": "Accessibility (WCAG)",
+            "level": 80,
+            "icon": "FaUniversalAccess",
+            "color": "#10b981"
+          }
+        ]
+      },
+      {
+        "title": "Design & Productivity",
+        "skills": [
+          {
+            "name": "Figma to Code",
+            "level": 85,
+            "icon": "FaFigma",
+            "color": "#F24E1E"
+          },
+          {
+            "name": "Component Architecture",
+            "level": 83,
+            "icon": "FaCubes",
+            "color": "#a855f7"
+          },
+          {
+            "name": "Performance Optimization",
+            "level": 78,
+            "icon": "FaBolt",
+            "color": "#fbbf24"
+          },
+          {
+            "name": "Cross-Browser Testing",
+            "level": 80,
+            "icon": "FaGlobe",
+            "color": "#06b6d4"
+          }
+        ]
+      }
+    ]
+  }

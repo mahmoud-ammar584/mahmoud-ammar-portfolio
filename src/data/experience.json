@@ -1,0 +1,50 @@
+[
+    {
+      "id": 1,
+      "year": "2024",
+      "title": "Started Web Development Journey",
+      "description": "Began learning HTML, CSS, and JavaScript fundamentals with a focus on responsive design and modern web standards.",
+      "icon": "FaCode",
+      "color": "#06b6d4"
+    },
+    {
+      "id": 2,
+      "year": "2024",
+      "title": "Johns Hopkins University Certificate",
+      "description": "Completed comprehensive Responsive Web Development course, mastering advanced CSS techniques, Grid, Flexbox, and mobile-first design principles.",
+      "icon": "FaGraduationCap",
+      "color": "#a855f7"
+    },
+    {
+      "id": 3,
+      "year": "2024",
+      "title": "React Ecosystem Specialization",
+      "description": "Deep-dived into React.js, learning component architecture, hooks, state management, and modern tooling with Vite and TailwindCSS.",
+      "icon": "FaReact",
+      "color": "#61DAFB"
+    },
+    {
+      "id": 4,
+      "year": "2024",
+      "title": "First React Projects Published",
+      "description": "Built and deployed multiple responsive web applications using React, including interactive components, landing pages, and UI libraries.",
+      "icon": "FaRocket",
+      "color": "#10b981"
+    },
+    {
+      "id": 5,
+      "year": "2024",
+      "title": "Active GitHub Contributor",
+      "description": "Maintaining consistent code contributions, building portfolio projects, and following best practices for version control and collaborative development.",
+      "icon": "FaGithub",
+      "color": "#ffffff"
+    },
+    {
+      "id": 6,
+      "year": "2024 - Present",
+      "title": "Continuous Learning & Growth",
+      "description": "Staying current with latest web technologies, performance optimization techniques, accessibility standards, and frontend best practices.",
+      "icon": "FaInfinity",
+      "color": "#fbbf24"
+    }
+  ]

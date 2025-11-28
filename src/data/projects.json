@@ -1,0 +1,68 @@
+[
+    {
+      "id": 1,
+      "title": "Paradise Nursery Shopping Platform",
+      "description": "A complete e-commerce shopping website for houseplants built with React and Redux. This project allows users to browse plants, add them to cart, and manage their shopping experience.",
+      "image": "/projects/paradise-nursery-shopping.png",
+      "tech": ["React", "TailwindCSS", "Framer Motion", "Vite"],
+      "liveUrl": "https://mahmoud-ammar584.github.io/paradise-nursery-shop/",
+      "githubUrl": "https://github.com/mahmoud-ammar584/paradise-nursery-shop.git",
+      "featured": true,
+      "category": "web-app"
+    },
+    {
+      "id": 2,
+      "title": "🚀 Elevator — Modern Social Media Platform (Frontend Only)",
+      "description": "A complete React + Vite social platform UI inspired by Meta, built with clean architecture, scalable components, and production-grade code.",
+      "image": "/projects/Elevator.png",
+      "tech": ["React", "JavaScript", "CSS3"],
+      "liveUrl": "https://mahmoud-ammar584.github.io/elevator/",
+      "githubUrl": "https://github.com/mahmoud-ammar584/elevator.git",
+      "featured": true,
+      "category": "component"
+    },
+    {
+      "id": 5,
+      "title": "Portfolio Landing Page",
+      "description": "a modern, responsive, and visually appealing personal portfolio website built with React.js and Tailwind CSS. This project showcases my skills, projects, and professional experience in a clean and user-friendly interface.",
+      "image": "/projects/Portfolio-Landing-Page.png",
+      "tech": ["React", "SCSS", "Framer Motion"],
+      "liveUrl": "https://github.com/mahmoud-ammar584/my-react-tailwind-portfolio.git",
+      "githubUrl": "https://github.com/mahmoud-ammar584/my-react-tailwind-portfolio.git",
+      "featured": true,
+      "category": "web-app"
+    },
+    {
+      "id": 3,
+      "title": "Dashboard foodics clone",
+      "description": "a fully responsive admin dashboard built with React.js. This project is designed to replicate the core layout and functionalities of a modern restaurant/food business dashboard.",
+      "image": "/projects/Screenshot 2025-11-28 213702.png",
+      "tech": ["React", "TailwindCSS", "Recharts", "React Router"],
+      "liveUrl": "https://github.com/mahmoud-ammar584/dashboard-foodics-clone.git",
+      "githubUrl": "https://github.com/mahmoud-ammar584/dashboard-foodics-clone.git",
+      "featured": true,
+      "category": "web-app"
+    },
+    {
+      "id": 4,
+      "title": "Responsive Navigation Menu",
+      "description": "Mobile-friendly navigation component with smooth hamburger menu animation and accessibility features. Fully customizable and reusable.",
+      "image": "/projects/nav-menu.webp",
+      "tech": ["React", "CSS3", "JavaScript"],
+      "liveUrl": "https://your-demo-link.com",
+      "githubUrl": "https://github.com/mahmoud/nav-menu",
+      "featured": false,
+      "category": "component"
+    },
+    {
+      "id": 6,
+      "title": "Form Validation System",
+      "description": "Advanced form handling with real-time validation, error messages, and success states. Built with React hooks and custom validation logic.",
+      "image": "/projects/form-validation.webp",
+      "tech": ["React", "JavaScript", "TailwindCSS"],
+      "liveUrl": "https://your-demo-link.com",
+      "githubUrl": "https://github.com/mahmoud/form-validation",
+      "featured": false,
+      "category": "component"
+    }
+  ]
