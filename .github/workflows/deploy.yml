@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-      
+
     steps:
       - name: Checkout main branch
         uses: actions/checkout@v4
@@ -27,6 +27,6 @@ jobs:
         run: npm run build
 
       - name: Deploy to GitHub Pages
-        run: npx gh-pages -d dist -t
+        run: npx gh-pages -d dist --force
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
