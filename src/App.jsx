@@ -14,7 +14,7 @@ function App() {
     document.documentElement.style.scrollBehavior = 'smooth';
 
     // Optional: Add page title
-    document.title = 'Mahmoud Ahmed Ammar - Junior QA Engineer & Frontend Developer';
+    document.title = 'Mahmoud Ahmed Ammar - Frontend Developer | React & JavaScript Specialist';
 
     // Optional: Add meta description
     const metaDescription = document.querySelector('meta[name="description"]');

@@ -93,16 +93,16 @@ const About = () => {
               </div>
 
               <h3 className="text-2xl font-bold text-gray-200 mb-2">Mahmoud Ahmed Ammar</h3>
-              <p className="text-primary-500 font-medium mb-4">Junior QA Engineer & Frontend Developer</p>
+              <p className="text-primary-500 font-medium mb-4">Frontend Developer</p>
 
               {/* Quick Stats/Badges */}
               <div className="grid grid-cols-2 gap-4 mt-6">
                 <div className="glass rounded-lg p-4">
-                  <div className="text-2xl font-bold gradient-text">QA</div>
-                  <div className="text-xs text-gray-400">Specialist</div>
+                  <div className="text-2xl font-bold gradient-text">React</div>
+                  <div className="text-xs text-gray-400">Expert</div>
                 </div>
                 <div className="glass rounded-lg p-4">
-                  <div className="text-2xl font-bold gradient-text">Frontend</div>
+                  <div className="text-2xl font-bold gradient-text">JavaScript</div>
                   <div className="text-xs text-gray-400">Developer</div>
                 </div>
               </div>
@@ -115,14 +115,13 @@ const About = () => {
             <div className="glass rounded-2xl p-8">
               <h3 className="text-2xl font-bold text-gray-200 mb-4">Professional Summary</h3>
               <p className="text-gray-400 leading-relaxed mb-4">
-                Highly motivated and detail-oriented Junior QA Engineer with proven experience in
-                identifying, documenting, and resolving software defects. Currently serving as a QA Tester at
-                YallaPlus, actively contributing to enhancing product stability and user satisfaction.
+                Passionate Frontend Developer with strong expertise in React, JavaScript, and modern web technologies. 
+                Dedicated to creating responsive, user-friendly applications and writing clean, maintainable code.
               </p>
               <p className="text-gray-400 leading-relaxed">
-                Possesses a strong analytical mindset and a proactive approach to ensuring high-quality software
-                delivery. Proficient in translating complex technical specifications into comprehensive test
-                cases and writing professional bug reports.
+                Proficient in building scalable web applications using industry best practices and modern development tools. 
+                Experienced in translating design mockups into fully functional components and optimizing application performance 
+                for better user experiences.
               </p>
             </div>
 

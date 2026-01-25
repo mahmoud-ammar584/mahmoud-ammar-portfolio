@@ -1,17 +1,17 @@
 [
   {
     "id": 1,
-    "year": "April 2025 – Present",
-    "title": "QA Tester at YallaPlus",
-    "description": "Actively collaborate with technical teams to identify, document, and resolve UI/UX system issues. Provide critical support in configuring digital products and execute test cases to report defects to development teams.",
-    "icon": "FaBug",
-    "color": "#ef4444"
+    "year": "Jan 2024 – Present",
+    "title": "Frontend Developer",
+    "description": "Developing responsive web applications using React and modern JavaScript frameworks. Focused on creating intuitive user interfaces and optimizing application performance.",
+    "icon": "FaCode",
+    "color": "#3b82f6"
   },
   {
     "id": 2,
     "year": "Until Oct 2024",
     "title": "Customer Support Specialist at Orange Egypt",
-    "description": "Identified and reported workflow inefficiencies and UI issues within internal systems (via Al-Safi Communications). Managed a high volume of customer technical queries requiring strong problem-solving skills.",
+    "description": "Identified and reported workflow inefficiencies and UI issues within internal systems. Managed a high volume of customer technical queries requiring strong problem-solving skills.",
     "icon": "FaHeadset",
     "color": "#ff9800"
   }

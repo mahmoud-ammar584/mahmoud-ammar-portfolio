@@ -126,7 +126,7 @@ const Contact = () => {
                 Career Objective
               </h3>
               <p className="text-gray-400 leading-relaxed">
-                To secure a Junior QA Engineer or QA Tester role where I can contribute to building reliable, high-
+                To secure a Frontend Developer role where I can leverage my React expertise to build scalable,
                 quality software while continuously developing my automation testing skills and technical expertise
                 within a professional engineering team.
               </p>
