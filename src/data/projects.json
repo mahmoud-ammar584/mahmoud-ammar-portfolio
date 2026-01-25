@@ -1,0 +1,81 @@
+[
+  {
+    "id": 1,
+    "title": "Paradise Nursery Shopping Platform",
+    "description": "Developed a comprehensive e-commerce platform focusing on quality assurance during development. Verified feature functionality (cart, checkout) against design specifications and ensured cross-browser compatibility.",
+    "image": "/my-react-tailwind-portfolio/projects/paradise-nursery-shopping.png",
+    "tech": [
+      "React",
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Git"
+    ],
+    "liveUrl": "https://mahmoud-ammar584.github.io/paradise-nursery-shop",
+    "githubUrl": "https://github.com/mahmoud-ammar584/paradise-nursery-shop.git",
+    "featured": true,
+    "category": "E-Commerce"
+  },
+  {
+    "id": 2,
+    "title": "Elevator — Social Media Platform",
+    "description": "Designed a modern social media UI with a focus on producing clean, production-grade code. Emphasized precise implementation and visual consistency across devices, which are core aspects of UI/UX testing.",
+    "image": "/my-react-tailwind-portfolio/projects/Elevator.png",
+    "tech": [
+      "React",
+      "CSS3",
+      "JavaScript",
+      "Responsive Design"
+    ],
+    "liveUrl": "https://mahmoud-ammar584.github.io/elevator",
+    "githubUrl": "https://github.com/mahmoud-ammar584/elevator.git",
+    "featured": false,
+    "category": "Social Media"
+  },
+  {
+    "id": 3,
+    "title": "Cashier System (POS)",
+    "description": "Developing a POS-style system as a learning project with testing implications. Provides hands-on experience with complex system logic and data flows, crucial for designing effective test scenarios.",
+    "image": "",
+    "tech": [
+      "React",
+      "JavaScript",
+      "Data Management"
+    ],
+    "liveUrl": "#",
+    "githubUrl": "https://github.com/mahmoud-ammar584/Run-Order-casher",
+    "featured": true,
+    "category": "Web App"
+  },
+  {
+    "id": 4,
+    "title": "Comprehensive Bug Report",
+    "description": "A showcase of meticulous bug reporting skills, including steps to reproduce and severity assessment. Demonstrates the ability to translate technical observations into actionable documentation.",
+    "image": "https://cdn-icons-png.flaticon.com/512/1541/1541612.png",
+    "tech": [
+      "Jira",
+      "Manual Testing",
+      "Bug Reporting",
+      "Documentation"
+    ],
+    "liveUrl": "https://drive.google.com/file/d/1FxQwQYUANHC2SSGRX_H6FISn0obFUQ3Z/view?usp=sharing",
+    "githubUrl": "#",
+    "featured": true,
+    "category": "QA & Testing"
+  },
+  {
+    "id": 5,
+    "title": "Portfolio Landing Page",
+    "description": "Designed a professional portfolio demonstrating modern web development practices and responsive design principles. Highlighting the importance of user-friendly interfaces and information architecture.",
+    "image": "/my-react-tailwind-portfolio/projects/Portfolio-Landing-Page.png",
+    "tech": [
+      "React",
+      "TailwindCSS",
+      "JavaScript"
+    ],
+    "liveUrl": "#",
+    "githubUrl": "https://github.com/mahmoud-ammar584/my-react-tailwind-portfolio.git",
+    "featured": false,
+    "category": "Portfolio"
+  }
+]

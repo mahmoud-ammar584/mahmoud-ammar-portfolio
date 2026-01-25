@@ -1,0 +1,115 @@
+{
+  "categories": [
+    {
+      "title": "QA & Testing",
+      "skills": [
+        {
+          "name": "Manual Testing",
+          "level": 90,
+          "icon": "FaCheckDouble",
+          "color": "#4caf50"
+        },
+        {
+          "name": "Bug Reporting",
+          "level": 85,
+          "icon": "FaBug",
+          "color": "#ef4444"
+        },
+        {
+          "name": "Test Case Design",
+          "level": 80,
+          "icon": "FaClipboardList",
+          "color": "#2196f3"
+        },
+        {
+          "name": "UI/UX Testing",
+          "level": 85,
+          "icon": "FaDesktop",
+          "color": "#9c27b0"
+        }
+      ]
+    },
+    {
+      "title": "Tools & Methodologies",
+      "skills": [
+        {
+          "name": "Jira",
+          "level": 85,
+          "icon": "SiJira",
+          "color": "#0052CC"
+        },
+        {
+          "name": "Postman",
+          "level": 60,
+          "icon": "SiPostman",
+          "color": "#FF6C37"
+        },
+        {
+          "name": "Agile/Scrum",
+          "level": 75,
+          "icon": "FaSyncAlt",
+          "color": "#E34F26"
+        },
+        {
+          "name": "Python (Learning)",
+          "level": 50,
+          "icon": "SiPython",
+          "color": "#3776AB",
+          "learning": true
+        }
+      ]
+    },
+    {
+      "title": "Frontend Development",
+      "skills": [
+        {
+          "name": "React.js",
+          "level": 80,
+          "icon": "FaReact",
+          "color": "#61DAFB"
+        },
+        {
+          "name": "JavaScript (ES6+)",
+          "level": 85,
+          "icon": "FaJs",
+          "color": "#F7DF1E"
+        },
+        {
+          "name": "HTML5 & CSS3",
+          "level": 90,
+          "icon": "FaHtml5",
+          "color": "#E34F26"
+        },
+        {
+          "name": "Git & GitHub",
+          "level": 85,
+          "icon": "FaGithub",
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "title": "Systems & Soft Skills",
+      "skills": [
+        {
+          "name": "CRM/POS Systems",
+          "level": 80,
+          "icon": "FaDatabase",
+          "color": "#607d8b"
+        },
+        {
+          "name": "Attention to Detail",
+          "level": 95,
+          "icon": "FaSearch",
+          "color": "#ff9800"
+        },
+        {
+          "name": "Problem Solving",
+          "level": 90,
+          "icon": "FaLightbulb",
+          "color": "#fdd835"
+        }
+      ]
+    }
+  ]
+}
