@@ -3,7 +3,7 @@
     "id": 1,
     "title": "Paradise Nursery Shopping Platform",
     "description": "Developed a comprehensive e-commerce platform focusing on quality assurance during development. Verified feature functionality (cart, checkout) against design specifications and ensured cross-browser compatibility.",
-    "image": "/my-react-tailwind-portfolio/projects/paradise-nursery-shopping.png",
+    "image": "/mahmoud-ammar-portfolio/projects/paradise-nursery-shopping.png",
     "tech": [
       "React",
       "HTML5",
@@ -20,7 +20,7 @@
     "id": 2,
     "title": "Elevator — Social Media Platform",
     "description": "Designed a modern social media UI with a focus on producing clean, production-grade code. Emphasized precise implementation and visual consistency across devices, which are core aspects of UI/UX testing.",
-    "image": "/my-react-tailwind-portfolio/projects/Elevator.png",
+    "image": "/mahmoud-ammar-portfolio/projects/Elevator.png",
     "tech": [
       "React",
       "CSS3",
@@ -67,7 +67,7 @@
     "id": 5,
     "title": "Portfolio Landing Page",
     "description": "Designed a professional portfolio demonstrating modern web development practices and responsive design principles. Highlighting the importance of user-friendly interfaces and information architecture.",
-    "image": "/my-react-tailwind-portfolio/projects/Portfolio-Landing-Page.png",
+    "image": "/mahmoud-ammar-portfolio/projects/Portfolio-Landing-Page.png",
     "tech": [
       "React",
       "TailwindCSS",
