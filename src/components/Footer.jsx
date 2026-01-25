@@ -14,7 +14,7 @@ const Footer = () => {
   ];
 
   const socialLinks = [
-    { icon: FaGithub, href: 'https://github.com/mahmoudammar', label: 'GitHub' },
+    { icon: FaGithub, href: 'https://github.com/mahmoud-ammar584', label: 'GitHub' },
     { icon: FaLinkedin, href: 'https://linkedin.com/in/mahmoud-ammar-784238319', label: 'LinkedIn' },
     { icon: FaEnvelope, href: 'mailto:mahmoudammar584@gmail.com', label: 'Email' },
   ];

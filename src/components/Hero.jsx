@@ -150,7 +150,7 @@ const Hero = () => {
             className="flex justify-center gap-6"
           >
             <motion.a
-              href="https://github.com/mahmoudammar"
+              href="https://github.com/mahmoud-ammar584"
               target="_blank"
               rel="noopener noreferrer"
               whileHover={{ scale: 1.2, rotate: 5 }}

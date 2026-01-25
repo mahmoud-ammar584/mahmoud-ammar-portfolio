@@ -26,7 +26,7 @@ Premium Personal Branding Portfolio Website built with modern web technologies.
 
 ```bash
 # Clone the repository
-git clone https://github.com/mahmoudammar/mahmoud-portfolio.git
+git clone https://github.com/mahmoud-ammar584/mahmoud-ammar-portfolio.git
 
 # Navigate to project directory
 cd mahmoud-portfolio
@@ -68,7 +68,7 @@ This project is open source and available under the [MIT License](LICENSE).
 
 **Mahmoud Ahmed Ammar**
 
-- GitHub: [@mahmoudammar](https://github.com/mahmoudammar)
+- GitHub: [@mahmoud-ammar584](https://github.com/mahmoud-ammar584)
 - LinkedIn: [mahmoudammar](https://linkedin.com/in/mahmoudammar)
 
 ## 🙏 Acknowledgments

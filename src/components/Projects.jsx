@@ -188,7 +188,7 @@ const Projects = () => {
             Want to see more? Check out my GitHub profile
           </p>
           <motion.a
-            href="https://github.com/mahmoudammar"
+            href="https://github.com/mahmoud-ammar584"
             target="_blank"
             rel="noopener noreferrer"
             whileHover={{ scale: 1.05 }}

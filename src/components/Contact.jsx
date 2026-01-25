@@ -37,7 +37,7 @@ const Contact = () => {
     {
       name: 'GitHub',
       icon: FaGithub,
-      href: 'https://github.com/mahmoudammar',
+      href: 'https://github.com/mahmoud-ammar584',
       color: '#ffffff',
       description: 'View my code',
     },
