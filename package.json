@@ -3,6 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "homepage": "https://mahmoud-ammar584.github.io/mahmoud-ammar-portfolio/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
